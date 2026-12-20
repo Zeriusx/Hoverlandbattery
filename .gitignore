@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+.vscode/
+.claude/
+memory-bank/
+CLAUDE.md
+*.user
+*.suo
+release/BatteryGlass.exe
